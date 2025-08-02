@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ride-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/ridedb
+    username: root
+    password: password
